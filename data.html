@@ -1,0 +1,22 @@
+{%extends "base.html"%}
+{%block title%}Dataset{%endblock%}
+
+{%block content%}
+<h1>Environmental impact of Apple devices</h1>
+<br><br><br>
+<table class="table table-striped-columns">
+  <thead>
+    <tr>
+      <th>Product</th>
+      <th>Purchase_Year</th>
+    </tr>
+  </thead>
+  <tbody>
+    {for data in apple}
+    <tr>
+      <td>{{data.Product}}</td>
+      <td>{{data.Purchase_Year}}</td>
+    </tr>
+  </tbody>
+</table>
+{%endblock%}

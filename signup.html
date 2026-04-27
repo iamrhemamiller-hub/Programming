@@ -1,0 +1,23 @@
+{%extends "base.html"%}
+{%block title%}Signup{%endblock%}
+
+{%block content%}
+<div class="mb-3">
+  <label for="exampleFormControlInput1" class="form-label">Username</label>
+  <input type="text" class="form-control" id="exampleFormControlInput1" placeholder="username_example">
+</div>
+<div class="mb-3">
+  <label for="email" class="form-label">Email address</label>
+  <input type="email" name="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+</div>
+<div class="mb-3">
+  <label for="password" class="form-label">Password</label>
+  <input type="password" name="password" class="form-control" id="exampleFormControlInput1" placeholder="password">
+</div>
+<div class="mb-3">
+  <label for="exampleFormControlInput1" class="form-label">Phone Number</label>
+  <input type="number" class="form-control" id="exampleFormControlInput1" placeholder="0123456789">
+</div>
+<br><br><br>
+<button class="btn btn-primary" type="submit">Sign Up</button>
+{%endblock%}
